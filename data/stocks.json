@@ -1,8 +1,28 @@
 {
-  "updated_at": "2026-11-30 03:58:06",
-  "updated_at_iso": "2026-11-30T03:58:06.325100+09:00",
-  "count": 184,
+  "updated_at": "2026-12-01 08:51:10",
+  "updated_at_iso": "2026-12-01T08:51:10.010296+09:00",
+  "count": 186,
   "stocks": [
+    {
+      "code": "7630",
+      "name": "（株）壱番屋",
+      "market": "プライム",
+      "designated_date": "2026/11/30",
+      "delisting_date": "",
+      "category": "監理銘柄（確認中）",
+      "risk_level": "高",
+      "last_trading_date": ""
+    },
+    {
+      "code": "3628",
+      "name": "（株）データホライゾン",
+      "market": "グロース",
+      "designated_date": "2026/11/30",
+      "delisting_date": "",
+      "category": "監理銘柄（確認中）",
+      "risk_level": "高",
+      "last_trading_date": ""
+    },
     {
       "code": "6727",
       "name": "（株）ワコム",
@@ -284,16 +304,6 @@
       "last_trading_date": ""
     },
     {
-      "code": "4722",
-      "name": "フューチャー（株）",
-      "market": "プライム",
-      "designated_date": "2026/07/29",
-      "delisting_date": "",
-      "category": "監理銘柄（確認中）",
-      "risk_level": "高",
-      "last_trading_date": ""
-    },
-    {
       "code": "5380",
       "name": "新東（株）",
       "market": "スタンダード",
@@ -374,6 +384,16 @@
       "last_trading_date": ""
     },
     {
+      "code": "4722",
+      "name": "フューチャー（株）",
+      "market": "プライム",
+      "designated_date": "2026/11/30",
+      "delisting_date": "2026/12/23",
+      "category": "整理銘柄",
+      "risk_level": "極高",
+      "last_trading_date": "2026/12/22"
+    },
+    {
       "code": "3276",
       "name": "（株）ＪＰＭＣ",
       "market": "プライム",
@@ -424,16 +444,6 @@
       "last_trading_date": "2026/12/15"
     },
     {
-      "code": "7878",
-      "name": "（株）光・彩",
-      "market": "スタンダード",
-      "designated_date": "2026/10/30",
-      "delisting_date": "2026/12/01",
-      "category": "整理銘柄",
-      "risk_level": "極高",
-      "last_trading_date": "2026/11/30"
-    },
-    {
       "code": "4059",
       "name": "（株）まぐまぐ",
       "market": "スタンダード",
@@ -482,6 +492,17 @@
       "category": "整理銘柄",
       "risk_level": "極高",
       "last_trading_date": "2026/12/31"
+    },
+    {
+      "code": "7878",
+      "name": "（株）光・彩",
+      "market": "スタンダード",
+      "designated_date": "",
+      "delisting_date": "2026/12/01",
+      "category": "上場廃止",
+      "risk_level": "廃止確定",
+      "reason": "申請による上場廃止",
+      "last_trading_date": "2026/11/30"
     },
     {
       "code": "6044",
