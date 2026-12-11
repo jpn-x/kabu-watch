@@ -1,8 +1,18 @@
 {
-  "updated_at": "2026-12-10 10:13:48",
-  "updated_at_iso": "2026-12-10T10:13:48.785102+09:00",
-  "count": 186,
+  "updated_at": "2026-12-11 13:01:56",
+  "updated_at_iso": "2026-12-11T13:01:56.354647+09:00",
+  "count": 187,
   "stocks": [
+    {
+      "code": "9632",
+      "name": "スバル興業（株）",
+      "market": "スタンダード",
+      "designated_date": "2026/12/10",
+      "delisting_date": "",
+      "category": "監理銘柄（確認中）",
+      "risk_level": "高",
+      "last_trading_date": ""
+    },
     {
       "code": "7630",
       "name": "（株）壱番屋",
@@ -174,16 +184,6 @@
       "last_trading_date": ""
     },
     {
-      "code": "3297",
-      "name": "（株）東武住販",
-      "market": "スタンダード",
-      "designated_date": "2026/10/13",
-      "delisting_date": "",
-      "category": "監理銘柄（確認中）",
-      "risk_level": "高",
-      "last_trading_date": ""
-    },
-    {
       "code": "7133",
       "name": "ＨＹＵＧＡ　ＰＲＩＭＡＲＹ　ＣＡＲＥ（株）",
       "market": "グロース",
@@ -238,16 +238,6 @@
       "name": "アルビス（株）",
       "market": "プライム",
       "designated_date": "2026/09/08",
-      "delisting_date": "",
-      "category": "監理銘柄（確認中）",
-      "risk_level": "高",
-      "last_trading_date": ""
-    },
-    {
-      "code": "4420",
-      "name": "イーソル（株）",
-      "market": "スタンダード",
-      "designated_date": "2026/09/01",
       "delisting_date": "",
       "category": "監理銘柄（確認中）",
       "risk_level": "高",
@@ -374,6 +364,26 @@
       "last_trading_date": ""
     },
     {
+      "code": "3297",
+      "name": "（株）東武住販",
+      "market": "スタンダード",
+      "designated_date": "2026/12/10",
+      "delisting_date": "2026/12/30",
+      "category": "整理銘柄",
+      "risk_level": "極高",
+      "last_trading_date": "2026/12/29"
+    },
+    {
+      "code": "4420",
+      "name": "イーソル（株）",
+      "market": "スタンダード",
+      "designated_date": "2026/12/10",
+      "delisting_date": "2027/01/04",
+      "category": "整理銘柄",
+      "risk_level": "極高",
+      "last_trading_date": "2027/01/01"
+    },
+    {
       "code": "7743",
       "name": "（株）シード",
       "market": "スタンダード",
@@ -414,26 +424,6 @@
       "last_trading_date": "2026/12/16"
     },
     {
-      "code": "3676",
-      "name": "（株）デジタルハーツホールディングス",
-      "market": "プライム",
-      "designated_date": "2026/11/20",
-      "delisting_date": "2026/12/11",
-      "category": "整理銘柄",
-      "risk_level": "極高",
-      "last_trading_date": "2026/12/10"
-    },
-    {
-      "code": "9246",
-      "name": "（株）プロジェクトホールディングス",
-      "market": "グロース",
-      "designated_date": "2026/11/19",
-      "delisting_date": "2026/12/11",
-      "category": "整理銘柄",
-      "risk_level": "極高",
-      "last_trading_date": "2026/12/10"
-    },
-    {
       "code": "2997",
       "name": "（株）ストレージ王",
       "market": "グロース",
@@ -464,16 +454,6 @@
       "last_trading_date": "2027/03/31"
     },
     {
-      "code": "8254",
-      "name": "（株）さいか屋",
-      "market": "スタンダード",
-      "designated_date": "2026/09/16",
-      "delisting_date": "2026/12/11",
-      "category": "整理銘柄",
-      "risk_level": "極高",
-      "last_trading_date": "2026/12/10"
-    },
-    {
       "code": "4760",
       "name": "（株）アルファ",
       "market": "スタンダード",
@@ -492,6 +472,39 @@
       "category": "整理銘柄",
       "risk_level": "極高",
       "last_trading_date": "2026/12/31"
+    },
+    {
+      "code": "3676",
+      "name": "（株）デジタルハーツホールディングス",
+      "market": "プライム",
+      "designated_date": "",
+      "delisting_date": "2026/12/11",
+      "category": "上場廃止",
+      "risk_level": "廃止確定",
+      "reason": "ＭＢＯ（公開買付け、株式併合）",
+      "last_trading_date": "2026/12/10"
+    },
+    {
+      "code": "9246",
+      "name": "（株）プロジェクトホールディングス",
+      "market": "グロース",
+      "designated_date": "",
+      "delisting_date": "2026/12/11",
+      "category": "上場廃止",
+      "risk_level": "廃止確定",
+      "reason": "他社による買収（公開買付け、株式等売渡請求による取得）",
+      "last_trading_date": "2026/12/10"
+    },
+    {
+      "code": "8254",
+      "name": "（株）さいか屋",
+      "market": "スタンダード",
+      "designated_date": "",
+      "delisting_date": "2026/12/11",
+      "category": "上場廃止",
+      "risk_level": "廃止確定",
+      "reason": "ＡＦＣ－ＨＤアムスライフサイエンスの完全子会社化（株式交換）",
+      "last_trading_date": "2026/12/10"
     },
     {
       "code": "7878",
