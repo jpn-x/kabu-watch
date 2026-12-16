@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-15 20:01:03",
-  "updated_at_iso": "2026-12-15T20:01:03.583292+09:00",
+  "updated_at": "2026-12-16 13:54:29",
+  "updated_at_iso": "2026-12-16T13:54:29.446807+09:00",
   "count": 189,
   "stocks": [
     {
@@ -444,16 +444,6 @@
       "last_trading_date": "2026/12/16"
     },
     {
-      "code": "2997",
-      "name": "（株）ストレージ王",
-      "market": "グロース",
-      "designated_date": "2026/11/16",
-      "delisting_date": "2026/12/16",
-      "category": "整理銘柄",
-      "risk_level": "極高",
-      "last_trading_date": "2026/12/15"
-    },
-    {
       "code": "4059",
       "name": "（株）まぐまぐ",
       "market": "スタンダード",
@@ -492,6 +482,17 @@
       "category": "整理銘柄",
       "risk_level": "極高",
       "last_trading_date": "2026/12/31"
+    },
+    {
+      "code": "2997",
+      "name": "（株）ストレージ王",
+      "market": "グロース",
+      "designated_date": "",
+      "delisting_date": "2026/12/16",
+      "category": "上場廃止",
+      "risk_level": "廃止確定",
+      "reason": "他社による買収（公開買付け、株式併合）",
+      "last_trading_date": "2026/12/15"
     },
     {
       "code": "3676",
