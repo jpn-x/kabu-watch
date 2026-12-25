@@ -1,8 +1,18 @@
 {
-  "updated_at": "2026-12-25 02:30:22",
-  "updated_at_iso": "2026-12-25T02:30:22.438323+09:00",
-  "count": 190,
+  "updated_at": "2026-12-25 20:01:06",
+  "updated_at_iso": "2026-12-25T20:01:06.324591+09:00",
+  "count": 191,
   "stocks": [
+    {
+      "code": "1813",
+      "name": "（株）不動テトラ",
+      "market": "プライム",
+      "designated_date": "2026/12/25",
+      "delisting_date": "",
+      "category": "監理銘柄（確認中）",
+      "risk_level": "高",
+      "last_trading_date": ""
+    },
     {
       "code": "9366",
       "name": "（株）サンリツ",
